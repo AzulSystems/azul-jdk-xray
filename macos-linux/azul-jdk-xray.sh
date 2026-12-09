@@ -1,6 +1,6 @@
 #!/bin/sh
 # Azul JDK X-Ray Tool for macOS / Linux.
-# Version 1.2.3
+# Version 1.2.4
 #
 # Copyright (c) 2026, Azul Systems, Inc. All rights reserved.
 # SPDX-License-Identifier: BSD-3-Clause
@@ -16,8 +16,8 @@
 # JDK 26 was dropped from the table: it is non-LTS, its support ended in
 # September 2026, and no 26 build was shipped for any CPU or CSPU since.
 # Any 26 install is therefore unpatched and is reported as outdated.
-TABLE_SOURCE="Oracle/OpenJDK November 2026 CSPU, 11 CVEs incl. CVE-2026-114938 (2026-11-17)"
-TABLE_DATE="2026-11-17"   # newest date in TABLE_SOURCE; shown in the banner
+TABLE_SOURCE="Azul Zulu December 2026 OOC (post-quantum TLS, 2026-12-08) / OpenJDK November 2026 CSPU (2026-11-17)"
+TABLE_DATE="2026-12-08"   # newest date in TABLE_SOURCE; shown in the banner
 NEXT_UPDATE="2026-12-15 (December CSPU)"
 VERSION_TABLE="8:513 11:33.1 17:21.1 21:13.1 25:5.1 27:1.1"
 
@@ -33,10 +33,10 @@ VERSION_TABLE="8:513 11:33.1 17:21.1 21:13.1 25:5.1 27:1.1"
 # The floor is the CA number; the SA build is one higher and also passes.
 # A floor of 99999 means no fixed build exists on that track yet, so every
 # build on it is outdated.
-ZULU_TABLE="8:98=0.201,97=0.201,95=0.304 11:92=201,91=201,89=304 17:70=201,69=203,67=304 21:54=201,53=201,51=304 25:38=201,37=201,35=304 27:30=201"
+ZULU_TABLE="8:98=0.201,97=0.201,95=0.304 11:92=201,91=201,89=304 17:70=201,69=205,67=304 21:54=201,53=203,51=304 25:38=201,37=203,35=304 27:30=201"
 # ------------------------------------------------------------
 
-XRAY_VERSION="1.2.3"   # keep in step with the Version line at the top
+XRAY_VERSION="1.2.4"   # keep in step with the Version line at the top
 AZUL_CONTACT="https://www.azul.com/products/core/#contact"
 AZUL_DOWNLOADS="https://www.azul.com/downloads/"
 AZUL_GET_PATCHED="https://azul.com/get-patched"

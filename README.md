@@ -1,6 +1,6 @@
 # Azul JDK X-Ray Tool
 
-Version: 1.2.3 - November 19, 2026
+Version: 1.2.4 - December 9, 2026
 
 A single-file script that answers one question: **is there a vulnerable Java on this machine?**
 
@@ -100,15 +100,15 @@ _Current table_ (Oracle/OpenJDK November 2026 CSPU, 11 CVEs incl. CVE-2026-11493
 
 Azul Zulu is checked differently. A Zulu install is judged on its Zulu build number, taken from `IMPLEMENTOR_VERSION`.
 
-_Current Zulu builds_ (November 2026 CSPU, 2026-11-17). Azul runs several supported tracks per release and each has its own floor.
+_Current Zulu builds_ (CPU tracks: Azul Zulu December 2026 OOC post-quantum TLS, 2026-12-08; PSU/July-based: November 2026 CSPU, 2026-11-17). Azul runs several supported tracks per release and each has its own floor.
 
 | Feature release | PSU (CA, free) | CPU (SA)    | July-based CPU (SA) |
 |-----------------|----------------|-------------|---------------------|
 | 8               | 8.98.0.201     | 8.97.0.201  | 8.95.0.304          |
 | 11              | 11.92.201      | 11.91.201   | 11.89.304           |
-| 17              | 17.70.201      | 17.69.203   | 17.67.304           |
-| 21              | 21.54.201      | 21.53.201   | 21.51.304           |
-| 25              | 25.38.201      | 25.37.201   | 25.35.304           |
+| 17              | 17.70.201      | 17.69.205   | 17.67.304           |
+| 21              | 21.54.201      | 21.53.203   | 21.51.304           |
+| 25              | 25.38.201      | 25.37.203   | 25.35.304           |
 | 27              | 27.30.201      | —           | —                   |
 
 A feature release **not** in the table is handled by comparing it to the newest
